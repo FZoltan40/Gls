@@ -2,15 +2,15 @@
 
 namespace Gls
 {
-    internal class Data
+    internal class AutoAdatok
     {
-        public DateTime Datum { get; set; }
-        public string Nev { get; set; }
-        public int Km { get; set; }
-        public int CsomagSzam { get; set; }
-        public int Fogyasztas { get; set; }
+        public DateTime Datum { get; }
+        public string Nev { get; }
+        public int Km { get; }
+        public int CsomagSzam { get; }
+        public int Fogyasztas { get; }
 
-        public Data(string sor)
+        public AutoAdatok(string sor)
         {
             string[] darabol = sor.Split(';');
             Datum = Convert.ToDateTime(darabol[0]);

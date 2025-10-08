@@ -1,0 +1,8 @@
+D:\Desktop\12BSzoftTest\Gls\Gls\bin\Debug\Gls.exe.config
+D:\Desktop\12BSzoftTest\Gls\Gls\bin\Debug\Gls.exe
+D:\Desktop\12BSzoftTest\Gls\Gls\bin\Debug\Gls.pdb
+D:\Desktop\12BSzoftTest\Gls\Gls\obj\Debug\Gls.csproj.AssemblyReference.cache
+D:\Desktop\12BSzoftTest\Gls\Gls\obj\Debug\Gls.csproj.CoreCompileInputs.cache
+D:\Desktop\12BSzoftTest\Gls\Gls\obj\Debug\Gls.exe
+D:\Desktop\12BSzoftTest\Gls\Gls\obj\Debug\Gls.pdb
+D:\Desktop\12BSzoftTest\Gls\Gls\obj\Debug\Gls.exe.config
